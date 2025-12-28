@@ -1,0 +1,36 @@
+/* .titleCards{
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.titleCards h2{
+    margin-bottom: 8px;
+} */
+.card-list{
+    display: flex;
+    gap: 10px;
+}
+.card-list img{
+    width: 240px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+.card img {
+    margin-top: 100px;
+    width: 180px;  /* Set a fixed width */
+    height: 200px; /* Set a fixed height */
+    object-fit: cover; /* Ensures the image fills the space while maintaining aspect ratio */
+    border-radius: 10px; /* Optional: Adds rounded corners */
+}
+.card-list .card{
+    position: relative;
+}
+.card-list .card p{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    text-decoration: none;
+    color: white;
+}
+.card-list ::-webkit-scrollbar{
+    display: none;
+}

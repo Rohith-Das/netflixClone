@@ -1,0 +1,98 @@
+
+.hero{
+    position: relative;
+    min-height: 100vh;
+}
+.hero-cap{
+    position: absolute;
+    width: 100%;
+    padding-left: 6%;
+    bottom: 0;
+    height: auto;
+    overflow: auto;
+}
+.hero-btns {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 50px;
+    
+}
+
+/* Play Button */
+.hero-btns .btn {
+    border: none;
+    outline: none;
+    padding: 12px 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b); /* Attractive gradient */
+    border-radius: 30px; /* Rounded button */
+    cursor: pointer;
+    box-shadow: 0px 5px 10px rgba(255, 65, 108, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+.hero-btns .btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 15px rgba(255, 65, 108, 0.4);
+}
+
+.hero-btns .btn img {
+    width: 30px;
+    transition: transform 0.3s ease;
+}
+
+.hero-btns .btn:hover img {
+    transform: scale(1.2);
+}
+
+/* Pause Button */
+.hero-btns .btn-dark-btn {
+    border: none;
+    outline: none;
+    padding: 12px 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #333, #555); /* Modern dark gradient */
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+.hero-btns .btn-dark-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.4);
+}
+
+.hero-btns .btn-dark-btn img {
+    width: 30px;
+    transition: transform 0.3s ease;
+}
+
+.hero-btns .btn-dark-btn:hover img {
+    transform: scale(1.2);
+}
+
+/* Button size */
+.btn, .btn-dark-btn {
+    width: 220px;
+    height: 55px;
+}
+.title-cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+.more-cards{
+    padding-left: 6%;
+}
